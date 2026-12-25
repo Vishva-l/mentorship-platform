@@ -1,0 +1,10 @@
+START HERE
+1) Read PROJECT-GUIDE.md.
+2) Create a free Supabase project and run database/schema.sql in Supabase SQL Editor.
+3) Copy frontend/.env.local.example to frontend/.env.local and fill in the Supabase URL + public key.
+4) Copy backend/.env.example to backend/.env and fill in the same Supabase URL + public key.
+5) Terminal 1: cd backend && npm install && npm run dev
+6) Terminal 2: cd frontend && npm install && npm run dev
+7) Open http://localhost:3000
+
+Do not use or publish the Supabase service_role/secret key. This project uses the public publishable/anon key with user authentication and RLS.
